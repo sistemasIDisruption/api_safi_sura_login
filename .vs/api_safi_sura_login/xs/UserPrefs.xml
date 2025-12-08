@@ -1,0 +1,33 @@
+﻿<Properties StartupConfiguration="{03732320-E77A-45DB-B4EB-27FC2A7DFD20}|Default">
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.ItemProperties.api__safi__sura__login PreferredExecutionTarget="/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app" />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MultiItemStartupConfigurations />
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.Workbench ActiveDocument="Utileria/Mailer.cs">
+    <Files>
+      <File FileName="Utileria/Mailer.cs" Line="1" Column="1" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="api_safi_sura_login" expanded="True">
+            <Node name="api_safi_sura_login" expanded="True">
+              <Node name="DAO" expanded="True">
+                <Node name="Usuario" expanded="True" />
+              </Node>
+              <Node name="Negocio" expanded="True">
+                <Node name="Usuario" expanded="True" />
+              </Node>
+              <Node name="Utileria" expanded="True">
+                <Node name="Mailer.cs" selected="True" />
+              </Node>
+            </Node>
+          </Node>
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+</Properties>
