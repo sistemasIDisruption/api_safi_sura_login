@@ -10,7 +10,7 @@ namespace api_safi_sura_login.Utileria
 {
     public class Mailer
     {
-        private string _direccion = "https://data-credit.net/IDashboard_sura/";
+        private string _direccion = "https://data-credit.site/IDashboard_sura/";
         private Log _log = new Log();
 
         public Mailer() { 
